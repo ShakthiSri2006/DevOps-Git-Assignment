@@ -1,3 +1,3 @@
 Login Module: Completed by Developer 1
-Payment Module: Pending
+Payment Module: Completed by Developer 2
 Project Status: Development in Progress
